@@ -28,4 +28,4 @@ Maintain absolute privacy, avoid cloud subscription fees, and run state-of-the-a
 Get the latest version of the application for your operating system by visiting the releases page:
 
 👉 **[Download from Releases](../../releases)**
-             
+              
